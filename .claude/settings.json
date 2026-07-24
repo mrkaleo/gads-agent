@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Glob",
+      "Grep",
+      "Edit",
+      "Write",
+      "Bash(.venv/bin/python tools/gads.py:*)",
+      "Bash(git:*)"
+    ]
+  }
+}

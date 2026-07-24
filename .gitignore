@@ -1,0 +1,18 @@
+# Credenciais — NUNCA versionar
+google-ads.yaml
+*.yaml.bak
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Contas de clientes — dados operacionais não vão para o repo público.
+# Remova estas linhas se quiser versionar as suas em um fork privado.
+contas/*
+!contas/_template/
+
+# macOS
+.DS_Store
